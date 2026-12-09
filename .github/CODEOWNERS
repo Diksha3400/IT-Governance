@@ -1,0 +1,19 @@
+# Default owner for the repository
+* @Diksha3400
+
+# Python source files
+*.py @Diksha3400
+
+# Database-related files
+database.py @Diksha3400
+
+# Configuration files
+*.json @Diksha3400
+*.yaml @Diksha3400
+*.yml @Diksha3400
+
+# GitHub Actions workflows
+/.github/workflows/ @Diksha3400
+
+# Protect the CODEOWNERS file itself
+/.github/CODEOWNERS @Diksha3400
