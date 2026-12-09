@@ -2,10 +2,10 @@
 * @Diksha3400
 
 # Python source files
-*.py @Diksha3400
+*.py @mokshapatel14
 
 # Database-related files
-database.py @Diksha3400
+database.py @mokshapatel14
 
 # Configuration files
 *.json @Diksha3400
@@ -13,7 +13,7 @@ database.py @Diksha3400
 *.yml @Diksha3400
 
 # GitHub Actions workflows
-/.github/workflows/ @Diksha3400
+/.github/workflows/ @mokshapatel14
 
 # Protect the CODEOWNERS file itself
-/.github/CODEOWNERS @Diksha3400
+/.github/CODEOWNERS @mokshapatel14
